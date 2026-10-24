@@ -1,0 +1,35 @@
+.chat-message-user,
+.chat-message-robot {
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.chat-message-user {
+justify-content: flex-end;
+}
+
+.chat-message-robot {
+    
+    justify-content: flex-start;
+
+}
+.chat-message-text{
+background-color: rgb(203, 203, 203);
+border-radius: 5px;
+padding: 10px 12px;
+font-size: 16px;
+max-width: 300px;
+
+}
+
+
+.profile-robot{
+margin-top: 0%;
+border-radius: 20px;
+}
+.chat-message-time {
+  font-size: 11px;
+  color: #ef0b0b;
+  margin-top: 4px;
+}
